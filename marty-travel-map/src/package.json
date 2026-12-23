@@ -1,0 +1,16 @@
+{
+  "name": "marty-travel-map",
+  "private": true,
+  "type": "module",
+  "description": "Builds ../index.html, the Marty Travel Map design storyboard page.",
+  "scripts": {
+    "geo": "node geo.mjs",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.2",
+    "topojson-client": "^3.1.0",
+    "topojson-simplify": "^3.0.3",
+    "us-atlas": "^3.0.1"
+  }
+}
